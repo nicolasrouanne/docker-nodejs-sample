@@ -9,6 +9,6 @@
 	},
 	"dependencies": {
 		"express": "^4.13.3",
-		"mongoose": "^4.2.1"
+		"mongoose": "^9.0.1"
 	}
 }
